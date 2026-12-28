@@ -153,3 +153,8 @@ tests/            core-engine test script
 dossier.json      entry summary
 LICENSE           MIT
 ```
+
+
+---
+## 接单定制
+想定制小网站 / 小 App / 朗读视频？学生党价格 19.9 元起，先看样品：https://rosezjh.github.io/zjh-custom-studio/
